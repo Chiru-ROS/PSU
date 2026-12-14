@@ -9,8 +9,9 @@
 #include <WiFiUdp.h>
 #include <Adafruit_PWMServoDriver.h>
 
-const char* ssid = "CMF";
-const char* password = "chiru2005";
+// Your own Wi-Fi name and password. Never commit the real ones.
+const char* ssid = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 WiFiUDP Udp;
 const int UDP_PORT = 4210;
