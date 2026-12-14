@@ -4,7 +4,7 @@
 
 A rover that finds a person's face on camera, keeps its turret pointed at it, and fires foam darts. It never fires by itself: a person presses the trigger.
 
-Built by **Chiranthan G**, an Electronics and Communication student at BMSIT, Bengaluru. Photos, videos and the full story: **[chiranthan.tech/psu](https://chiranthan.tech/psu)**
+Built by **Chiranthan G**, an Electronics and Communication student at BMSIT, Bengaluru. It was registered as a college project for a team of four. Photos, videos and the full story: **[chiranthan.tech/psu](https://chiranthan.tech/psu)**
 
 | The finished rover | The controller |
 |---|---|
